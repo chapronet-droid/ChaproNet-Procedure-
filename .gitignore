@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+data/estimates.db
+output/*.txt
+.streamlit/secrets.toml
+
+# Unrelated legacy project living in this same folder - not part of this repo
+Legacy working version/
+backup/
+
+# Local Claude Code tool configuration - not project source
+.claude/

@@ -1,0 +1,27 @@
+{
+  "reference_levels": {
+    "standard_installation": 1.00,
+    "moderate_difficulty": 1.15,
+    "difficult_installation": 1.30,
+    "very_difficult_installation": 1.50
+  },
+  "conditions": {
+    "open_ceiling": {"label": "Open Ceiling", "multiplier": 1.00},
+    "drop_ceiling": {"label": "Drop Ceiling", "multiplier": 1.05},
+    "drywall": {"label": "Drywall", "multiplier": 1.05},
+    "plaster": {"label": "Plaster", "multiplier": 1.15},
+    "concrete": {"label": "Concrete", "multiplier": 1.35},
+    "brick": {"label": "Brick", "multiplier": 1.35},
+    "finished_occupied_property": {"label": "Finished / Occupied Property", "multiplier": 1.15},
+    "new_construction": {"label": "New Construction", "multiplier": 1.00},
+    "attic": {"label": "Attic", "multiplier": 1.25},
+    "crawlspace": {"label": "Crawlspace", "multiplier": 1.35},
+    "exterior_work": {"label": "Exterior Work", "multiplier": 1.10},
+    "roof_work": {"label": "Roof Work", "multiplier": 1.40},
+    "high_ceilings": {"label": "High Ceilings", "multiplier": 1.25},
+    "limited_access": {"label": "Limited Access", "multiplier": 1.20},
+    "overnight_work": {"label": "Overnight Work", "multiplier": 1.30},
+    "weekend_work": {"label": "Weekend Work", "multiplier": 1.15},
+    "hazardous_or_dirty_conditions": {"label": "Hazardous or Dirty Conditions", "multiplier": 1.30}
+  }
+}

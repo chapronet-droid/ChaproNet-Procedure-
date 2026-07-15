@@ -1,0 +1,27 @@
+{
+  "questions": [
+    {"key": "cable_pathway_confirmed", "text": "Is the cable pathway confirmed?", "risk_if_answer": "No", "weight": 2},
+    {"key": "equipment_accessible", "text": "Is all equipment accessible?", "risk_if_answer": "No", "weight": 2},
+    {"key": "electrical_power_available", "text": "Is electrical power available?", "risk_if_answer": "No", "weight": 2},
+    {"key": "internet_service_active", "text": "Is internet service active?", "risk_if_answer": "No", "weight": 1},
+    {"key": "permits_required", "text": "Are permits required?", "risk_if_answer": "Yes", "weight": 2},
+    {"key": "asbestos_suspected", "text": "Is asbestos suspected?", "risk_if_answer": "Yes", "weight": 3},
+    {"key": "drawings_available", "text": "Are drawings available?", "risk_if_answer": "No", "weight": 1},
+    {"key": "after_hours_required", "text": "Is after-hours work required?", "risk_if_answer": "Yes", "weight": 2},
+    {"key": "other_trades_involved", "text": "Are other trades involved?", "risk_if_answer": "Yes", "weight": 1},
+    {"key": "patching_painting_required", "text": "Is patching or painting required?", "risk_if_answer": "Yes", "weight": 1},
+    {"key": "weather_may_affect", "text": "Is weather likely to affect the project?", "risk_if_answer": "Yes", "weight": 2},
+    {"key": "unknown_wiring_conditions", "text": "Are there unknown existing wiring conditions?", "risk_if_answer": "Yes", "weight": 3}
+  ],
+  "thresholds": {
+    "low_max": 5,
+    "medium_max": 11,
+    "high_max": 18
+  },
+  "contingency_by_level": {
+    "Low": 0.05,
+    "Medium": 0.10,
+    "High": 0.15,
+    "Very High": 0.20
+  }
+}

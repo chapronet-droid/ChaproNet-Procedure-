@@ -1,0 +1,13 @@
+{
+  "material_markup_pct": 0.25,
+  "overhead_pct": 0.12,
+  "contingency_pct_default": 0.10,
+  "target_gross_margin_pct": 0.40,
+  "minimum_gross_margin_pct": 0.25,
+  "max_allowed_gross_margin_pct": 0.60,
+  "premium_price_adder_pct": 0.12,
+  "minimum_service_charge": 350.00,
+  "mobilization_fee_default": 150.00,
+  "sales_commission_pct": 0.05,
+  "payment_processing_fee_pct": 0.03
+}
